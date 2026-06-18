@@ -1,7 +1,5 @@
 # 🪞 The Mood Mirror
 
-> *Type anything. Watch the universe feel it.*
-
 An interactive educational experience that teaches Sentiment Analysis through a cinematic, scrollable journey — built with React + FastAPI, featuring a live constellation visualization engine.
 
 ---
