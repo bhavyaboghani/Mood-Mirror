@@ -183,5 +183,3 @@ Both run on every request. Results are merged into one response showing both per
 5. Deploy ✓ (No env vars needed unless using DB)
 
 ---
-
-*Built for the Vizuara Full Stack Development Internship Assignment*
